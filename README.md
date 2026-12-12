@@ -79,7 +79,7 @@ Latency: `ITER + 2` clocks. Throughput: one result per clock.
 
 The test passes if no sample exceeds 1.5 LSB of error for the 16-iteration cores.
 
-![Sine and cosine waveform](docs/waveform_sin_cos.png)
+![Sine and cosine waveform](waveform_sin_cos.png)
 
 ### Results
 
